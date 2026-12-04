@@ -1920,7 +1920,7 @@ wheels = [
 ]
 
 [[package]]
-name = "ppt-pinn"
+name = "ppd-pinn"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
